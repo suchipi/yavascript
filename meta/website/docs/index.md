@@ -36,6 +36,7 @@ Here is a list of all of YavaScript's builtin APIs, aside from those normally fo
 - [`cat`]: Read one or more files
 - [`cd`]: Change the working directory
 - [`chmod`]: Change file/folder permissions
+- [`curl`]: Make web requests (http, https, ftp, ...)
 - [`dirname`]: Exclude last component from a path
 - [`echo`]: Print values to stdout
 - [`exit`]: Stop execution
